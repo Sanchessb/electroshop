@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <!-- =========================
+       CONFIGURAÇÃO DO SITE
+       Aqui ficam os metadados e o CSS
+  ========================== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- TÍTULO DA ABA DO NAVEGADOR -->
+  <title>ElectroShop</title>
+
+  <!-- CSS GLOBAL DO PROJETO -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- =========================
+       HEADER (MENU DO SITE)
+       Contém logo + navegação
+  ========================== -->
+  <header class="header">
+
+    <div class="left">
+      <!-- LOGO DO SITE -->
+      <div class="logo">E</div>
+      <h2>ElectroShop</h2>
+    </div>
+
+    <nav>
+      <!-- LINKS DE NAVEGAÇÃO -->
+      <a href="#home">Início</a>
+      <a href="#produtos">Produtos</a>
+      <a href="carrinho.html">Carrinho 🛒</a>
+    </nav>
+
+  </header>
+
+  <!-- =========================
+       MAIN (CONTEÚDO PRINCIPAL)
+       Tudo o que muda na página fica aqui
+  ========================== -->
+  <main>
+
+    <!-- HERO (BANNER INICIAL) -->
+    <section id="home" class="hero">
+
+      <!-- TÍTULO PRINCIPAL -->
+      <h1>Acessórios Eletrônicos Premium</h1>
+
+      <!-- SUBTÍTULO -->
+      <p>Os melhores produtos para seu smartphone</p>
+
+      <!-- BOTÃO QUE ROLA PARA PRODUTOS -->
+      <button id="btnProdutos">Ver Produtos</button>
+
+    </section>
+
+    <!-- =========================
+         SEÇÃO DE PRODUTOS
+         Aqui os produtos serão carregados via API (JS)
+    ========================== -->
+    <section id="produtos" class="products">
+
+      <!-- TÍTULO DA SEÇÃO -->
+      <header class="products-header">
+        <h2>Nossos Produtos</h2>
+        <p>Encontre os melhores acessórios</p>
+      </header>
+
+      <!-- FILTROS DE CATEGORIA -->
+<div class="filters">
+  <button class="active" data-filter="all">Todos</button>
+  <button data-filter="capinhas">Capinhas</button>
+  <button data-filter="audio">Áudio</button>
+  <button data-filter="carregadores">Carregadores</button>
+  <button data-filter="protecao">Proteção</button>
+</div>
+  
+
+      <!-- GRID DOS PRODUTOS -->
+      <!-- IMPORTANTE: JS vai preencher automaticamente via API -->
+      <div class="grid"></div>
+
+    </section>
+
+    <!-- =========================
+         NEWSLETTER
+         Área de captura de usuário
+    ========================== -->
+    <section class="newsletter">
+
+      <header>
+        <h2>Receba Nossas Ofertas</h2>
+        <p>Cadastre-se e receba descontos exclusivos</p>
+      </header>
+
+      <!-- BOTÃO DE CADASTRO -->
+      <button>Cadastrar</button>
+
+    </section>
+
+  </main>
+
+  <!-- =========================
+       FOOTER (RODAPÉ)
+       Informações finais do site
+  ========================== -->
+  <footer class="footer">
+
+    <div class="footer-container">
+
+      <!-- INFO DA LOJA -->
+      <section class="footer-brand">
+        <h3>ElectroShop</h3>
+        <p>Sua loja de acessórios eletrônicos</p>
+      </section>
+
+      <!-- REDES SOCIAIS -->
+      <section class="footer-social">
+
+        <a href="https://www.linkedin.com/in/risanches/" target="_blank" class="social">
+          <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn">
+          LinkedIn
+        </a>
+
+        <a href="https://github.com/Sanchessb" target="_blank" class="social">
+          <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub">
+          GitHub
+        </a>
+
+      </section>
+
+      <!-- CONTATO -->
+      <section class="footer-contact">
+        <p>📧 richard.sanches14@gmail.com</p>
+      </section>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="copy">
+      © 2026 Richard Sanches
+    </div>
+
+  </footer>
+
+  <!-- =========================
+       JAVASCRIPT PRINCIPAL
+       Controla:
+       - produtos da API
+       - filtro
+       - carrinho
+  ========================== -->
+  <script src="script.js" defer></script>
+
+</body>
+</html>

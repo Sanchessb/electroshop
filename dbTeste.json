@@ -1,0 +1,39 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Capinha iPhone 15 Pro Premium",
+      "preco": 49.90,
+      "categoria": "capinhas",
+      "imagem": "images/capinha-iphone-15-pro-premium.png"
+    },
+    {
+      "id": 2,
+      "nome": "Fone Bluetooth Premium Preto",
+      "preco": 199.90,
+      "categoria": "audio",
+      "imagem": "images/fone-bluetooth-premium-preto.png"
+    },
+    {
+      "id": 3,
+      "nome": "Carregador USB-C 20W Branco",
+      "preco": 79.90,
+      "categoria": "carregadores",
+      "imagem": "images/carregador-usb-c-20w-branco.png"
+    },
+    {
+      "id": 4,
+      "nome": "Película Vidro 3D Premium",
+      "preco": 29.90,
+      "categoria": "protecao",
+      "imagem": "images/pelicula-vidro-3d-premium.png"
+    },
+    {
+      "id": 5,
+      "nome": "Case Antishock Premium",
+      "preco": 59.90,
+      "categoria": "protecao",
+      "imagem": "images/case-antishock-premium.png"
+    }
+  ]
+}
