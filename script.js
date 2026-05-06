@@ -47,11 +47,11 @@ function formatCategoria(cat) {
 // ======================
 async function loadProducts() {
   try {
-    // 🔥 CORREÇÃO PRINCIPAL AQUI
-    const res = await fetch("./dbTeste.json");
+    // ✔ CORREÇÃO PRINCIPAL: caminho mais seguro no GitHub Pages
+    const res = await fetch("dbTeste.json");
 
     if (!res.ok) {
-      throw new Error("Não foi possível carregar dbTeste.json (404)");
+      throw new Error("Erro ao carregar dbTeste.json (arquivo não encontrado)");
     }
 
     const data = await res.json();
@@ -68,8 +68,9 @@ async function loadProducts() {
 // RENDER PRODUTOS
 // ======================
 function renderProducts(products) {
-  grid.classList.remove("filtered");
+  if (!grid) return;
 
+  grid.classList.remove("filtered");
   grid.innerHTML = "";
 
   products.forEach(prod => {
