@@ -66,7 +66,7 @@ Isso me ajudou muito a entender não só a solução, mas o porquê das coisas f
 
 ## 🌐 Link do projeto
 
-👉 https://SEU-USUARIO.github.io/electroshop/
+👉 https://sanchessb.github.io/electroshop/
 
 ---
 
