@@ -63,6 +63,13 @@ Isso me ajudou muito a entender não só a solução, mas o porquê das coisas f
 - Interface responsiva simples
 
 ---
+🧭 Como funciona
+
+O usuário acessa o site e visualiza os produtos organizados por categorias. Para comprar, basta clicar no botão de carrinho 🛒 em cada produto. O item é adicionado automaticamente ao carrinho.
+
+Depois, o usuário pode acessar a página do carrinho, revisar os produtos selecionados, ajustar quantidades e finalizar a compra.
+
+O carrinho mantém os itens salvos durante a navegação, garantindo uma experiência simples e contínua.
 
 ## 🌐 Link do projeto
 
