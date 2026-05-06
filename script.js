@@ -47,7 +47,13 @@ function formatCategoria(cat) {
 // ======================
 async function loadProducts() {
   try {
-    const res = await fetch("./dbteste.json");
+    // 🔥 CORREÇÃO PRINCIPAL AQUI
+    const res = await fetch("./dbTeste.json");
+
+    if (!res.ok) {
+      throw new Error("Não foi possível carregar dbTeste.json (404)");
+    }
+
     const data = await res.json();
 
     allProducts = data.produtos;
@@ -62,7 +68,7 @@ async function loadProducts() {
 // RENDER PRODUTOS
 // ======================
 function renderProducts(products) {
-  grid.classList.remove("filtered"); // 👈 reset layout
+  grid.classList.remove("filtered");
 
   grid.innerHTML = "";
 
@@ -114,7 +120,7 @@ document.addEventListener("DOMContentLoaded", () => {
           item => item.categoria === filter
         );
 
-        grid.classList.add("filtered"); // 👈 ativa layout compacto
+        grid.classList.add("filtered");
         renderProducts(filtered);
       }
     });
